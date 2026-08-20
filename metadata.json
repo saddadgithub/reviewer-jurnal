@@ -1,0 +1,8 @@
+{
+  "name": " SINTA Reviewer saddad",
+  "description": "Asesor manuskrip akademis kritis untuk standar Scopus Q1 dan SINTA 2026, menganalisis metodologi, keselarasan IMRaD, bahasa akademik, dan deteksi teks hasil AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
